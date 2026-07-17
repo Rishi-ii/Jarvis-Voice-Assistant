@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Databases
+**/*.db
+
+# Virtual Environments
+envjarvis/
+envjarvis_old/
+
+# VS Code / IDE configs
+.vscode/
+.idea/
